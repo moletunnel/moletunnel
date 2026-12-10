@@ -30,7 +30,7 @@ and traffic masks get through DPI firewalls where ordinary VPNs are blocked.
 |---|---|---|
 | **Android** | [**Google Play**](https://play.google.com/store/apps/details?id=com.mole.client) · [APK](https://github.com/moletunnel/moletunnel/releases/latest) | Android 7+ · full-device VPN |
 | **iPhone & iPad** | [**App Store**](https://apps.apple.com/app/id6833924268) | iOS 15+ · full-device VPN |
-| **macOS** | [`.dmg`](https://github.com/moletunnel/moletunnel/releases/latest) | Apple Silicon |
+| **macOS** | [`.dmg`](https://github.com/moletunnel/moletunnel/releases/latest) | Apple Silicon · Intel |
 | **Windows** | [`Setup.exe` / portable `.zip`](https://github.com/moletunnel/moletunnel/releases/latest) | x64 |
 | **Linux** | [`.deb` · `.rpm` · `.AppImage` · `.tar.gz`](https://github.com/moletunnel/moletunnel/releases/latest) | x64 |
 
